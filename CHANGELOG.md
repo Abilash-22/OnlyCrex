@@ -661,6 +661,669 @@
 
 Build provenance: `gh attestation verify patches-1.0.0.mpp -R Abilash-22/OnlyCrex`
 
+## 1.0.0 (2026-12-16)
+
+### Important
+- **Breaking:** The patch bundle is built for Morphe patcher 2.0.0 and needs Morphe Manager 2.0 or newer. Manager 1.x shows "Update Morphe" and offers no patches from it
+- **Breaking:** The patch bundle is built for Morphe patcher 2.3.0 and needs Morphe Manager 2.5.0 or newer. Older Managers (2.0 to 2.4) cannot load it
+
+### Changes
+- Improved: Add Sofascore disable ads patch
+- Improved: Add Brave Origin patch and curate patch set to 7 apps
+- Improved: Add 365Scores, Livescore, IPTV, and FishBuddy patches
+- Improved: Add EasyNotes and LibrePods patches with smoke tests
+- **sofascore:** Improved: Re-anchor patches for 26.09.07
+- Improved: Add FairEmail, Tasker, Swift Backup, Aqua Mail and Weather Underground patches
+- **monefy:** Improved: Add Enable Premium patch and bump supported versions
+- Fixed: Resolve the Sofascore telemetry crash and FotMob+ fingerprint drift
+- Fixed: Make Aqua Mail premium apply and drop the unusable Swift Backup patch
+- Improved: Add Bluecoins, Flashscore, OneFootball and OsmAnd patches
+- **fotmob:** Fixed: Support 237.17536.20260911 by anchoring the getter on shape
+- Fixed: Re-verify every app against the latest builds and re-anchor four broken patches
+- Improved: Add Textra, jetAudio and Unified Remote patches
+- **unifiedremote:** Fixed: Force the local License.Status gate instead of RevenueCat
+- Improved: Add Futbin Disable ads patch
+- Improved: Add Pocket Color Wheel Disable ads patch
+- Fixed: Verify Sofascore, MyFitnessPal and 365Scores patches on their latest builds
+- **anydesk:** Fixed: Also force the license name and banner type (issue [#21](https://github.com/Abilash-22/OnlyCrex/issues/21))
+- Improved: Add YouCut Enable Pro patch
+- Improved: Add Simple Radio and WiFi Analyzer patches
+- Improved: Add Pi Music Player patches
+- **sofascore:** Fixed: Keep Facebook SDK initialized so login works (issue [#24](https://github.com/Abilash-22/OnlyCrex/issues/24))
+- Improved: Add Zedge Disable ads patch
+- **anydesk:** Fixed: Remove Enable Premium patch (issue [#23](https://github.com/Abilash-22/OnlyCrex/issues/23))
+- **sofascore:** Fixed: Remove Block marketing notifications patch (issue [#25](https://github.com/Abilash-22/OnlyCrex/issues/25))
+- **zedge:** Fixed: Remove Disable ads patch, PairIP shield (issue [#29](https://github.com/Abilash-22/OnlyCrex/issues/29))
+- **sofascore:** Improved: Restore Block marketing notifications with push-delivery note (issue [#25](https://github.com/Abilash-22/OnlyCrex/issues/25))
+- Improved: Add Shazam Disable telemetry patch
+- Improved: Add Podcast Republic Disable ads patch
+- Improved: Add Castbox Disable ads patch
+- Improved: Add Moon+ Reader Disable ads patch
+- **aquamail:** Fixed: Return a licensed snapshot from getLicenseData (issue [#16](https://github.com/Abilash-22/OnlyCrex/issues/16))
+- Improved: Add SoundHound Disable ads patch
+- Fixed: Fail loudly when required patch anchors stop matching
+- **iptv:** Fixed: Switch ads to the built-in no-ads provider and unlock access control (issue [#35](https://github.com/Abilash-22/OnlyCrex/issues/35))
+- **iptv:** Fixed: Enforce the playlist-settings lock
+- Improved: Add OneCricket, Fishing Points, AiScore and BeSoccer patches
+- Improved: Add Native Camera Enable Premium and license check patches
+- **sofascore:** Fixed: Support 26.09.28 and hide promotion banners
+- Improved: Add #Notepad Enable Premium and Disable ads patches
+- **brave:** Fixed: Support Brave 1.96.61
+- **brave:** Improved: Add experimental Disable telemetry, Disable ads and Hide promotional prompts patches
+- Fixed: Support latest app versions, re-anchor YouCut, Bluecoins and BoxBox, remove Saphe Link
+- **iptv:** Fixed: Stop Disable ads crashing on launch (issue [#35](https://github.com/Abilash-22/OnlyCrex/issues/35))
+- **youcut:** Fixed: Drop patch — native integrity kill-gate is unpatchable (issue [#44](https://github.com/Abilash-22/OnlyCrex/issues/44))
+- **wunderground:** Fixed: Stop ads returning after a few launches (issue [#45](https://github.com/Abilash-22/OnlyCrex/issues/45))
+- **librera:** Improved: Add Disable ads patch
+- **alarmclock:** Improved: Add Disable ads patch for Alarm Clock Xtreme
+- **bizcal:** Improved: Add Disable ads patch for Business Calendar 2
+- **expertplayer:** Improved: Add Disable ads patch for TV Smarters Player Expert
+- **expertplayer:** Improved: Add experimental Enable Premium patch
+- **shazam:** Improved: Add Open in Morphe YouTube apps patch ([#48](https://github.com/Abilash-22/OnlyCrex/issues/48))
+- Fixed: Correct APK file types and version strings for Morphe's APK finder
+- **smartwod:** Improved: Add Disable ads and Enable Premium patches for SmartWOD Timer
+- **bluemail:** Improved: Add Disable ads patch for BlueMail
+- **shared:** Improved: Add GmsCore support and Spoof signature builders
+- **365scores:** Improved: Add Enable Premium, Disable update prompts, GmsCore support and Spoof signature
+- **shared:** Fixed: Anchor GmsCore availability check on its signature warning and route Google ID requests to BeginSignIn
+- **sofascore:** Improved: Add GmsCore support and Spoof signature, block Firebase In-App Messaging
+- **shared:** Fixed: Clear stale GmsCore library fingerprint matches between patcher runs
+- **truecaller:** Improved: Add Truecaller 26.39.6 patches
+- **kakaotalk:** Improved: Add KakaoTalk 26.8.3 patches
+- **flashscore:** Fixed: Support 26.10.2 and point downloads to apkcube
+- Fixed: Support new versions of MyFitnessPal, Livescore, OsmAnd, Simple Radio, Shazam and Native Camera
+- **flashscore:** Improved: Add telemetry, rating, marketing-popup and update-prompt patches; extend Disable ads
+- **easylauncher:** Improved: Add Easy Homescreen 1.10.28 patches
+- **hevy:** Improved: Add Hevy 3.1.16 patches
+- **fotmob:** Improved: Unlock the exclusive app icons; updated to version 238.17794
+- **aiscore:** Fixed: Updated to version 4.3.2
+- **librepods:** Fixed: Updated to version 1.0.1-rc1-play
+- **wifianalyzer:** Fixed: Updated to version 3.11.2
+- **boxbox:** Fixed: Make Disable ads and Enable Premium work; updated to version 5.4.17
+- **crex:** Improved: Add CREX 26.10.06 patches
+- **futbin:** Fixed: Remove the 27.5 target, which was a malicious repack
+- **line:** Improved: Add LINE 26.15.1 patches
+- **flashscore:** Improved: Add Hide betting content patch
+- **tasker:** Fixed: Updated to version 6.6.20
+- **simpleradio:** Fixed: Stop the crash on first launch; updated to version 6.2.4
+- **kakaotalk:** Fixed: Warn that Kakao Pay and certificates may not work
+- **aiscore:** Fixed: Restore goal alerts on patched builds
+- Improved: Add universal Remove screenshot restriction patch
+- **futbin:** Fixed: Block Nimbus and Anzu ads and remove empty ad slots; updated to version 27.06
+- **truecaller:** Fixed: Stop "premium expired" notices and Max resets; add tab hiding
+- **intervaltimer:** Improved: Add Interval Timer 2.3.30 patches
+- **duplila:** Improved: Add Duplila - Mirror Screen 5.1 patches
+- Fixed: Harden Disable ads against ad SDK crashes in 11 apps
+- **luckyclick:** Improved: Add LuckyClick 3.28 patches
+- **simpleradio:** Fixed: Updated to version 6.3.0
+- **livescore:** Fixed: Updated to version 10.3.1
+- **myfitnesspal:** Improved: Block Datadog telemetry; updated to version 26.41.0
+- **hevy:** Fixed: Updated to version 3.2.0
+- **truecaller:** Fixed: Updated to version 26.40.5; remove the Clone package option
+- **bizcal:** Improved: Add Unlock Pro and Disable telemetry; updated to version 2.55.7
+- **vesselfinder:** Improved: Add VesselFinder 6.7.8 ad removal
+- **wsj:** Improved: Add The Wall Street Journal ad removal
+- **truecaller:** Improved: Remove the call-list Premium promo row; add Hide Messages tab
+- Improved: Add the Heval Controls in-app settings framework
+- Improved: Add Brevent Enable Premium patch
+- **linkedin:** Improved: Add Heval Controls with a nav panel entry and Hide Puzzle Games
+- **moneycontrol:** Improved: Add Moneycontrol 14.6.2 ad removal (experimental)
+- **truecaller:** Improved: Add Fix T9 contact search and Hide Wear OS settings, hide the Settings Premium row
+- **linkedin:** Fixed: Remove LinkedIn support
+- **truecaller:** Improved: Disable ads also hides the contacts Premium row and stops ad syncs
+- **hyperion:** Improved: Add Hyperion Launcher 2.2.7 Enable Premium
+- **yahoosports:** Improved: Add Yahoo Sports 12.10.3 Disable ads and Hide betting promotions
+- **bluetoothfinder:** Improved: Add Bluetooth Scanner 1.9.3 Disable ads
+- **blescanner:** Improved: Add BLE Scanner 4.8 Disable ads
+- **ircodefinder:** Improved: Add IrCode Finder 14.17.0 (build 206) Disable ads
+- **prolauncher:** Improved: Add Pro Launcher 2.4.2 Enable Premium
+- **via:** Improved: Add Via 7.3.3 Disable telemetry
+- **digisport:** Improved: Add Digi Sport 1.1.15 patches
+- **guardian:** Improved: Add The Guardian 6.238.23405 patches
+- **truecaller:** Fixed: Keep the navigation bar space when only Calls is left
+- Fixed: Refuse injected smali that the patcher silently drops
+- **433:** Improved: Add 433 2.3.548 patches
+- **sofascore:** Improved: Updated to version 26.10.05, add Hide betting content and Disable rating prompts
+- **livescore:** Fixed: Updated to version 10.3.2
+- **mailcom:** Improved: Add mail.com 9.18.3 patches
+- **eurosport:** Improved: Add Eurosport 8.33.0 patches
+- **lequipe:** Improved: Add L'Équipe 10.69.1 Disable ads (experimental)
+- **scores365:** Fixed: Updated to version 14.9.7
+- **onefootball:** Fixed: Updated to version 15.146.0
+- **futbin:** Fixed: Updated to version 27.08
+- **crex:** Fixed: Updated to version 26.10.07
+- **transfermarkt:** Improved: Add Transfermarkt 4.3.2 Disable ads and Disable telemetry
+- **bleacherreport:** Improved: Add Bleacher Report 11.12.0.33 Disable ads, Disable telemetry and Hide betting content
+- **firefoxfocus:** Improved: Add Firefox Focus 158.0 Add-on support, Enable about:config, Disable telemetry, Disable rating prompts and Hide promotional prompts
+- **firefox:** Improved: Add Firefox 158.0 Disable telemetry, Hide sponsored content, Enable about:config, Unlock secret settings, Hide promotional prompts and Keep background tabs loaded
+- **gmscore:** Fixed: Open the MicroG RE download page only once
+- **truecaller:** Improved: Add Hide business media, block the Offer Hub and more trackers, enable GmsCore support by default
+- **truecaller:** Fixed: Keep the classic call log swipe actions in Restore classic call log
+- **fotmob:** Improved: Add GmsCore support and Spoof signature for Sign in with Google
+- **shazam:** Improved: Add Spoof signature with a Spotify connection fix, and GmsCore support
+- **kakaotalk, line:** Fixed: Remove KakaoTalk and LINE support
+- **sofascore, shazam, brave, truecaller:** Fixed: Complete the telemetry, Web Discovery and server-backed premium gates
+- **ads:** Fixed: Make Disable ads block what it promises in Castbox, Podcast Republic, Pi Music Player, BeSoccer, Expert Player and Moneycontrol
+- Fixed: Fail loudly on drift and harden GmsCore support
+- Fixed: Keep only the latest verified version per app and correct the patch notes
+- **truecaller:** Improved: Add Disable contact upload
+- **wemuslim:** Improved: Add WeMuslim 3.5.4 support
+- **shazam:** Fixed: Open the Spotify login in a browser tab
+- **sofascore:** Improved: Updated to version 26.10.12, skip ad SDK start-up and disable more telemetry
+- **fotmob:** Improved: Updated to version 239.17834.20261016, add Disable ads, Disable telemetry, Hide betting content, Disable rating prompts and Disable FotMob+ promo popup
+- **truecaller:** Improved: Updated to version 26.41.5, add Disable auto-launch, Disable nags, Hide promotions and Hide after-call screen for contacts
+- Fixed: Shorten patch descriptions
+- **truecaller:** Improved: Add Show caller number in call log
+- Fixed: Match partial fingerprint strings by prefix or substring
+- **iptv:** Fixed: Remove IPTV support
+- **brave:** Improved: Updated to version 1.98.60
+- **yahoosports:** Fixed: Updated to version 12.26.1
+- **onefootball:** Fixed: Updated to version 15.147.0
+- **shazam:** Fixed: Updated to version 16.64.0-261015
+- **truecaller:** Fixed: Stop Enable Premium from crashing the Premium tab ([#77](https://github.com/Abilash-22/OnlyCrex/issues/77))
+- **lequipe:** Fixed: Updated to version 10.70.0
+- **eurosport:** Fixed: Updated to version 8.34.1
+- **433:** Fixed: Updated to version 2.3.585
+- **nativecamera:** Fixed: Updated to version 1.4.5
+- **osmand:** Fixed: Updated to version 5.4.11
+- **onefootball:** Fixed: Remove more in-feed ads
+- Improved: Upgrade to Morphe patcher 2.0.0
+- **librepods:** Fixed: Updated to version 1.0.4-play
+- **truecaller:** Improved: Add Hide call log filters
+- **easynotes:** Fixed: Updated to version 1.3.64.0929
+- **hyperion:** Fixed: Updated to version 2.2.13
+- **moonreader:** Fixed: Updated to version 10.8
+- **bizcal:** Fixed: Updated to version 2.55.8
+- **pimusicplayer:** Fixed: Updated to version 3.2.1.0_release_1
+- **castbox:** Fixed: Updated to version 11.27.0
+- **fishingpoints:** Fixed: Updated to version 4.8.0
+- **duplila:** Fixed: Updated to version 5.3
+- **fishbuddy:** Fixed: Updated to version 11.0.137
+- **prolauncher:** Fixed: Updated to version v2.4.3
+- **expertplayer:** Fixed: Updated to version 11.3.0
+- **mailcom:** Fixed: Updated to version 9.19.0
+- **boxbox:** Fixed: Updated to version 5.4.18
+- Improved: Declare the original signing certificate for each supported app
+- **firefox:** Fixed: Updated to version 158.0.2
+- **firefoxfocus:** Fixed: Updated to version 158.0.2
+- **fairemail:** Fixed: Updated to version 1.2339
+- **myfitnesspal:** Fixed: Updated to version 26.42.0
+- **guardian:** Fixed: Updated to version 6.239.23439
+- **hevy:** Fixed: Updated to version 3.2.2
+- **luckyclick:** Fixed: Updated to version 4.8
+- **wsj:** Fixed: Updated to version 15.11.0.42207
+- **firefoxfocus:** Improved: Add Dark Reader to the Extensions manager
+- **truecaller:** Improved: Add Hide frequently called contacts and Hide important senders
+- **niagara:** Improved: Add Disable telemetry
+- **forzafootball:** Improved: Add Forza Football with Disable ads, Disable telemetry and Hide betting content
+- **niagara:** Improved: Add Enable Premium
+- **forzafootball:** Improved: Add Enable Premium and Spoof signature
+- **rarecam:** Improved: Add Enable Premium and Disable license check
+- **rtenews:** Improved: Add Disable ads
+- **upnote:** Improved: Add Enable Premium
+- **structured:** Improved: Add Enable Premium and Disable license check
+- **bookly:** Improved: Add Enable Premium
+- **minimalist:** Improved: Add Enable Premium
+- **droidcam:** Improved: Add Disable ads
+- **mango:** Improved: Add Enable Premium and Disable license check
+- **wemuslim:** Improved: Add Hide feed clutter
+- **taskito:** Improved: Add Enable Premium
+- **timetune:** Improved: Add Enable Premium
+- **bbcnews:** Improved: Add Disable ads
+- **sofascore:** Fixed: Updated to version 26.10.19
+- **myfitnesspal:** Fixed: Updated to version 26.43.0
+- **365scores:** Fixed: Updated to version 14.9.8
+- **crex:** Fixed: Updated to version 26.10.09
+- **transfermarkt:** Fixed: Updated to version 4.3.3
+- **shazam:** Fixed: Updated to version 16.65.0-261022
+- **wsj:** Fixed: Updated to version 15.12.0.42675
+- **expertplayer:** Fixed: Updated to version 11.4.0
+- **brave:** Fixed: Updated to version 1.98.62
+- **easylauncher:** Fixed: Updated to version 1.10.29
+- **fotmob:** Fixed: Updated to version 240.17974.20261023
+- **drtv:** Improved: Add DRTV with Disable telemetry, Auto skip intro and Allow free rotation
+- **viaplay:** Improved: Add Viaplay with Disable telemetry and Skip ads
+- **bold:** Improved: Add Disable ads
+- **hevy:** Fixed: Updated to version 3.2.4
+- **besoccer:** Fixed: Updated to version 6.7.0
+- **bleacherreport:** Fixed: Updated to version 11.13.0.39
+- **hyperion:** Fixed: Updated to version 2.2.14
+- **rarecam:** Fixed: Updated to version 1.0.92
+- **ztnnotepad:** Fixed: Updated to version 5.4.4.19080
+- **livescore:** Fixed: Updated to version 10.4
+- **aquamail:** Fixed: Updated to version 2.8.1
+- **easynotes:** Fixed: Updated to version 1.3.65.1019
+- **bluemail:** Fixed: Updated to version 2.2.418
+- **moneycontrol:** Fixed: Updated to version 14.6.3.RC0
+- **onecricket:** Fixed: Updated to version 26.10.01
+- **taskito:** Improved: Add Hide Premium tab
+- **fotmob:** Improved: Add Use system font
+- **fotmob:** Fixed: Correct the 240.17974 versionCode
+- **truecaller:** Improved: Add Swap call answer and decline buttons, updated to version 26.42.5
+- **truecaller:** Improved: Add Disable call button haptics
+- **truecaller:** Fixed: Guard the toggle override and button swap inserts
+- **fotmob:** Fixed: Use the device font in Use system font
+- **truecaller:** Improved: Swap the buttons in the incoming call notification too
+- **fotmob:** Fixed: Resolve the device font once and record the font hooks
+- **truecaller:** Improved: Add Heval Controls
+- **truecaller:** Fixed: Keep Heval Controls patches on Root Mount installs
+- **truecaller:** Improved: Add tab, call log and call screen switches to Heval Controls
+- **sofascore:** Improved: Add Heval Controls with sport, match tab and promo switches
+- **tasker:** Improved: Add GmsCore support for Google sign-in
+- **sports:** Fixed: Updated to version BeSoccer 6.7.1, 365Scores 14.9.9 and Yahoo Sports 12.27.0
+- **librepods:** Fixed: Remove LibrePods support
+- **gpsmapcamera:** Improved: Add GPS Map Camera Editor support
+- Improved: Rename Heval Controls to Patch settings
+- **gpsmapcamera:** Improved: Add GmsCore support so the map shows
+- **truecaller:** Fixed: Stop the swapped call notification cutting off its buttons
+- **365scores:** Fixed: Updated to version 15.0.0
+- **fotmob:** Improved: Add Patch settings, animation and refresh switches, and lighter startup
+- Fixed: Updated to version Brave 1.98.63, Firefox 159.0, Expert Player 11.6.1, jetAudio 13.2.0, RareCam 1.0.95, SmartWOD 1.47.1, LuckyClick 2026/10/22 and Structured 3.9.6 (30537)
+- **sofascore:** Improved: Add animation and widget refresh switches, and lighter startup
+- **niagara:** Fixed: Updated to version 1.16.34
+- Improved: Add list pickers to Patch settings
+- **fotmob:** Improved: Add Hide countries
+- **truecaller:** Improved: Add Hide profile menu items ([#120](https://github.com/Abilash-22/OnlyCrex/issues/120))
+- **onefootball:** Fixed: Updated to version 15.148.0
+- **sofascore:** Improved: Add Hide countries
+- **truecaller:** Fixed: Make the profile Premium banner helper callable from its renderers
+- **sofascore:** Fixed: Hide teams and players of hidden countries in search
+- **sofascore:** Fixed: Hide players of hidden countries and keep country names in the picker
+- Improved: Show country flags in the Hidden countries pickers
+- Improved: Load real flag images in the country pickers
+- **sofascore:** Improved: Add Hide competitions
+- **fotmob:** Improved: Add Hide competitions
+- Improved: Add DNS filter for Brave, Firefox and Firefox Focus ([#121](https://github.com/Abilash-22/OnlyCrex/issues/121))
+- **fotmob:** Fixed: Mark bundled leagues loaded only after parsing
+- **fotmob:** Fixed: Updated to version 241.18134.20261030
+- **sofascore:** Fixed: Updated to version 26.10.26
+- Fixed: Updated to version Tasker 6.7.8, Shazam 16.66.0-261029, MyFitnessPal 26.44.0, mail.com 9.20.2, Futbin 27.10 and WeMuslim 3.5.5
+- **firefoxfocus:** Fixed: Updated to version 159.0.1
+- **firefoxfocus:** Fixed: Publish the add-on menu bridge safely across threads
+- Fixed: Updated to version Duplila 5.4 and Librera 10.0.22
+- **flashscore:** Fixed: Updated to version 26.11.4
+- Fixed: Updated to version Truecaller 26.43.5 and Niagara 1.16.35
+- **guardian:** Fixed: Updated to version 6.241.23504
+- **niagara:** Improved: Add Fix home screen numbers tile
+- **truecaller:** Improved: Add poor network and ad campaign analytics controls
+- **notialarm:** Improved: Add Enable Premium and Disable license check
+- **addmusic:** Improved: Add Enable Premium
+- **firefoxfocus:** Improved: Add Move address bar to the bottom
+- **fotmob:** Improved: Add Show FotMob+ logo
+- **flashscore:** Improved: Add Use system font
+- **flashscore:** Improved: Add Spoof signature, Patch settings and Animation speed
+- **flashscore:** Improved: Add Force edge-to-edge
+- **truecaller:** Improved: Add Privacy defaults
+- **flashscore:** Improved: Add Block marketing notifications
+- **sofascore:** Improved: Add Disable update prompts, Hide match chat and Hide main tabs
+- **truecaller:** Fixed: Keep Privacy defaults to its own settings
+- **firefoxfocus:** Fixed: Keep the page clear of the bottom address bar
+- **flashscore:** Fixed: Finish Use system font and tidy the new patches
+- **truecaller:** Fixed: Turn Hide poor network warning on once selected
+- **addmusic:** Fixed: Guard the premium result override
+- **flashscore:** Fixed: Keep bold text bold and blend the navigation bar area
+- **wemuslim:** Improved: Add Hide activity banners
+- **truecaller:** Improved: Show the caller number for contacts too
+- **exfilemanager:** Improved: Add EX File Manager support
+- **firefox:** Fixed: Updated to version 159.0.1
+- **livescore:** Fixed: Updated to version 10.4.1
+- **brave:** Fixed: Updated to version 1.99.55
+- **hevy:** Fixed: Updated to version 3.2.5
+- **crex:** Fixed: Updated to version 26.11.01
+- **bluemail:** Fixed: Updated to version 2.2.424
+- **futbin:** Fixed: Updated to version 27.11
+- **easylauncher:** Fixed: Updated to version 1.10.31
+- **taskito:** Fixed: Updated to version 1.3.4
+- **hyperion:** Fixed: Updated to version 2.2.16
+- **football433:** Fixed: Updated to version 2.3.608
+- **sofascore:** Improved: Add Unlock developer options
+- **yousee:** Improved: Add Disable telemetry
+- **ekstrabladet:** Improved: Add Disable telemetry
+- **ekstrabladet:** Fixed: Cover Snowplow in Disable telemetry
+- **nordjyske:** Improved: Add Disable ads and Disable telemetry
+- **danish-news:** Improved: Add Jyllands-Posten and Politiken telemetry
+- **berlingske:** Improved: Add Disable telemetry
+- **danish-news:** Improved: Block WebView ads in Jyllands-Posten and Politiken
+- **berlingske:** Improved: Add Disable ads
+- **bt:** Improved: Add Disable ads and Disable telemetry
+- **information:** Improved: Add Disable telemetry
+- **nordjyske:** Improved: Add Unlock articles paywall bypass
+- **weekendavisen:** Improved: Add Disable telemetry
+- **danish-news:** Improved: Add the PugPig papers Fyens, Stiften and JydskeVestkysten
+- **herning:** Improved: Add Disable telemetry
+- **tipsbladet:** Improved: Add Disable telemetry
+- **tv2nyheder:** Improved: Add Disable ads and Disable telemetry
+- **tv2play:** Improved: Add Disable telemetry
+- **blockbuster:** Improved: Add Disable telemetry
+- **nordiskfilmplus:** Improved: Add Disable telemetry
+- **allente:** Improved: Add Disable telemetry
+- **danish-news:** Fixed: Shorten patch descriptions
+- **danish-news:** Fixed: Apply Firebase telemetry switches in bytecode
+- **truecaller:** Improved: Hide all referral offers, add Disable Who viewed me and more privacy switches
+- **fotmob:** Improved: Add Spoiler-free mode
+- **fotmob:** Improved: Choose what Spoiler-free mode hides in Patch settings
+- **sofascore:** Improved: Add Spoiler-free mode
+- **sofascore:** Fixed: Describe the spoiler-free master switch accurately
+- **365scores:** Improved: Add Spoiler-free mode
+- **patch-settings:** Improved: Add row and category icons, collapsible sections and search
+- **patch-settings:** Improved: Show animation speed as one Normal/Faster/Off choice
+- **patch-settings:** Improved: Give spoiler-free its own section and plain names
+- **365scores:** Improved: Add Patch settings with Spoiler-free switches
+- **365scores:** Improved: Add Hide competitions and Hide countries
+- **dns:** Improved: Add a custom DNS-over-HTTPS resolver option
+- **365scores:** Improved: Add AMOLED black
+- **sofascore:** Improved: Add AMOLED black
+- **fotmob:** Improved: Add AMOLED black
+- **mango:** Fixed: Keep Pro unlocked after the Play Billing purchase query
+- **patch-settings:** Improved: Add profiles, export and import
+- **fotmob:** Improved: Make AMOLED black a Patch settings switch
+- **patch-settings:** Improved: Add a one-tap Calm mode preset
+- **patch-settings:** Improved: Show AMOLED black as a read-only row in Sofascore and 365Scores
+- **drtv:** Fixed: Updated to version 4.40.4
+- **truecaller:** Improved: Hide promotions also turns off the Gold gift promo
+- Fixed: Drop the WiFi Analyzer, Unified Remote and LuckyClick patches
+- Fixed: Drop RareCam, Duplila and four small Danish telemetry-only apps
+- Fixed: Drop the Textra and Bluecoins patches
+- **digisport:** Fixed: Disable live stream ads is no longer experimental
+- **shazam:** Fixed: Updated to version 16.67.0-261105
+- **myfitnesspal:** Fixed: Updated to version 26.45.0
+- **yahoosports:** Fixed: Updated to version 12.28.1
+- **hevy:** Fixed: Updated to version 3.2.6
+- **bluemail:** Fixed: Updated to version 2.2.426
+- **librera:** Fixed: Updated to version 10.0.31
+- **simpleradio:** Fixed: Updated to version 6.3.1
+- **niagara:** Fixed: Updated to version 1.16.36
+- **mango:** Fixed: Updated to version 1.67
+- **notialarm:** Fixed: Updated to version 1.3.31
+- **yousee:** Fixed: Updated to version 13.12.0 (build 22025)
+- **polnews:** Fixed: Updated to version 4.1.5
+- **pimusicplayer:** Fixed: Updated to version 3.2.3.0_release_1
+- **besoccer:** Fixed: Updated to version 6.7.1 (versionCode 23005546)
+- **fishingpoints:** Fixed: Updated to version 4.8.1
+- **lequipe:** Fixed: Updated to version 10.71.1
+- **webviewads:** Fixed: Keep the app's own WebViewClient when blocking ads
+- **jyllandsposten:** Fixed: Updated to version 2026.10.15
+- **viaplay:** Fixed: Updated to version 26.44.0
+- **onefootball:** Fixed: Updated to version 15.150.0
+- **futbin:** Fixed: Updated to version 27.13
+- **intervaltimer:** Fixed: Updated to version 2.3.31
+- **sofascore:** Fixed: Updated to version 26.11.03
+- **sofascore:** Improved: Add a Turn off video autoplay switch
+- **patch-settings:** Improved: Make Patch settings easier to read and regroup the Sofascore sections
+- **fotmob:** Fixed: AMOLED black no longer empties the league table rows
+- **fotmob:** Improved: AMOLED black also darkens buttons, switches, popups, segmented tabs and predictor sheets
+- **wemuslim:** Improved: Hide activity banners also hides the home pop-up and floating event icon
+- **wemuslim:** Improved: Add Hide Ummah tab and Hide shortcut promotions
+- **flashscore:** Fixed: Updated to version 26.11.6
+- Fixed: Stop pinning Taskito's renamed class and make three optional anchors mandatory
+- Fixed: Use the checked smali helpers in Brave, Sofascore, Truecaller and WeMuslim
+- **bbcnews:** Fixed: Updated to version 2026.10.0
+- **eurosport:** Fixed: Updated to version 8.35.0
+- **bizcal:** Fixed: Updated to version 2.56.0
+- **addmusic:** Fixed: Updated to version 9.6
+- **wsj:** Fixed: Updated to version 15.13.0.44249
+- **gpsmapcamera:** Fixed: Updated to version 1.0.32
+- **truecaller:** Fixed: Updated to version 26.44.6
+- **brave:** Fixed: Updated to version 1.99.56
+- **scores365:** Fixed: Updated to version 15.0.1
+- Fixed: Tighten the Truecaller tab-list guard and the WSJ section-ads match
+- Fixed: Correct the garbled app names L'Équipe and RTÉ News
+- **sofascore:** Improved: Add compact match lists, keep screen on, clean shared links and a screenshot prompt switch
+- **truecaller:** Improved: Add a switch to hide the cards above the Messages inbox
+- **samsungkeyboard:** Improved: Add Samsung Keyboard for non-Samsung phones
+- **samsungkeyboard:** Fixed: Stop Galaxy Store links from crashing the keyboard
+- **fairemail:** Fixed: Updated to version 1.2341
+- **tv2nyheder:** Fixed: Updated to version 2026.11-10189
+- **librera:** Fixed: Updated to version 10.0.35
+- **viaplay:** Fixed: Updated to version 26.45.0
+- **via:** Fixed: Updated to version 7.4.1
+- **hevy:** Fixed: Updated to version 3.2.7.1
+- **easylauncher:** Fixed: Updated to version 1.10.33
+- **bluetoothfinder:** Fixed: Updated to version 1.9.4
+- **mango:** Fixed: Updated to version 1.68
+- **droidcam:** Fixed: Updated to version 10.0
+- **bleacherreport:** Fixed: Updated to version 11.14.0.35
+- **firefox:** Fixed: Updated to version 160.0
+- **firefoxfocus:** Fixed: Updated to version 160.0
+- Fixed: Drop the Tasker patches
+- **ccleaner:** Improved: Add ads, telemetry and premium patches
+- **youcut:** Improved: Add ads, telemetry, premium and native signature patches
+- **fxexplorer:** Improved: Add Enable Premium
+- **actionlauncher:** Improved: Add Enable Premium
+- **actionlauncher:** Improved: Add Disable ads and Disable telemetry
+- **beeper:** Improved: Add Enable Premium
+- **beeper:** Improved: Add Disable telemetry
+- **beeper:** Improved: Add GmsCore support
+- **fxexplorer:** Fixed: Record the APK type FX File Explorer is fetched as
+- **beeper:** Fixed: Correct the signer hash and lift the real account limits
+- **actionlauncher:** Fixed: Check the premium anchor matches exactly one method
+- **ccleaner:** Fixed: Anchor the ads switch on its log string instead of an obfuscated name
+- **flashscore:** Fixed: Keep Bold text steady with Use system font ([#128](https://github.com/Abilash-22/OnlyCrex/issues/128))
+- **truecaller:** Improved: Add a switch to call a number by tapping it in the call history ([#158](https://github.com/Abilash-22/OnlyCrex/issues/158))
+- **hevalcontrols:** Fixed: Wait for the first unlock instead of failing in direct boot
+- **samsungkeyboard:** Improved: Add Patch settings with swipe down to dismiss and switches for every patch
+- Improved: Upgrade to Morphe patcher 2.3.0
+- **flashscore:** Improved: Add switches to hide betting, match polls and news, and stop Microsoft Clarity
+- **flashscore:** Improved: Add an opt-in AMOLED black theme
+- **flashscore:** Improved: Add a spoiler-free mode that hides scores and alerts for marked matches
+- **flashscore:** Improved: Add a switch to hide competitions from match lists
+- **aiscore:** Improved: Add Disable ads and Disable telemetry
+- **livescore:** Improved: Add Hide betting content and Disable telemetry, extend Disable ads
+- **onefootball:** Improved: Add Disable telemetry and Hide betting content
+- **bbcnews:** Fixed: Add Spoof signature to restore push notifications
+- **guardian:** Fixed: Add Spoof signature to restore push notifications
+- **truecaller:** Improved: Hide the share and invite cards above search history
+- **brave:** Fixed: Updated to version 1.99.57
+- **bluemail:** Fixed: Updated to version 2.2.432
+- **boxbox:** Fixed: Updated to version 5.4.19
+- **monefy:** Fixed: Updated to version 1.23.0
+- **aiscore:** Fixed: Updated to version 4.3.3
+- **fishingpoints:** Fixed: Updated to version 4.8.2
+- **nativecamera:** Fixed: Updated to version 1.4.8
+- **bookly:** Fixed: Updated to version 2.4.3
+- **prolauncher:** Fixed: Updated to version v2.4.4
+- **fotmob:** Fixed: Updated to version 242.18410.20261117
+- **truecaller:** Fixed: Updated to version 26.45.5
+- **truecaller:** Improved: Add a switch to hide surveys
+- **shazam:** Fixed: Updated to version 16.68.0-261112
+- **onefootball:** Fixed: Updated to version 15.151.0
+- **firefox:** Fixed: Updated to version 160.0.1
+- **firefox-focus:** Fixed: Updated to version 160.0.1
+- **futbin:** Fixed: Updated to version 27.14
+- **hyperion:** Fixed: Updated to version 2.2.17
+- **beeper:** Fixed: Updated to version 4.65.0
+- **bookly:** Fixed: Updated to version 2.4.4
+- **taskito:** Fixed: Updated to version 1.3.4 (1341)
+- **mailcom:** Fixed: Updated to version 9.21.2
+- **sofascore:** Fixed: Updated to version 26.11.09
+- **smartlauncher:** Improved: Add premium, telemetry, promotions and the Galaxy Buds3 Pro widget fix
+- **expertplayer:** Fixed: Updated to version 11.6.3
+- **bluemail:** Fixed: Updated to version 2.2.436
+- **crex:** Fixed: Updated to version 26.11.04
+- **hyperion:** Fixed: Updated to version 2.2.19
+- **yahoosports:** Fixed: Updated to version 12.29.0
+- **niagara:** Fixed: Updated to version 1.16.37
+- **bookly:** Fixed: Updated to version 2.4.5
+- **niagara:** Improved: Add opt-in Raise widget stack limit
+- **hevy:** Fixed: Updated to version 3.2.8
+- **livescore:** Fixed: Updated to version 10.5.1
+- **futbin:** Fixed: Updated to version 27.15
+- **tv2play:** Fixed: Updated to version 2026.11
+- **365scores:** Fixed: Updated to version 15.0.2
+- **crex:** Fixed: Updated to version 26.11.07
+- **myfitnesspal:** Fixed: Updated to version 26.46.0
+- **beeper:** Fixed: Updated to version 4.66.2
+- **lequipe:** Fixed: Updated to version 10.72.0
+- **mango:** Fixed: Updated to version 1.70
+- **minimalist:** Fixed: Updated to version 1.22.10v238
+- **easynotes:** Fixed: Updated to version 1.3.66.1117
+- **brave:** Fixed: Updated to version 1.100.58
+- **sofascore:** Fixed: Hide scores in the main match lists with Spoiler-free mode
+- **digisport:** Fixed: Updated to version 1.1.16
+- **sofascore:** Improved: Spoiler-free mode hides a marked match only while it is live
+- **sofascore:** Fixed: Filter the main list's popular events and close two Hide sports and update gaps
+- **sofascore:** Fixed: Say when the full-time push is blocked
+- **fotmob:** Improved: Spoiler-free mode hides a marked match only while it is live
+- Fixed: Say when Spoof signature gets an already patched APK
+- **sofascore:** Improved: Spoiler-free mode hides the tabs, incidents and search score of a marked match
+- **sofascore:** Improved: Hide a competition or country from its own page
+- Fixed: Review Patch settings defaults for Flashscore and Truecaller
+- **brave:** Improved: Userscript manager extension
+- **brave:** Improved: Userscripts patch
+- **brave:** Fixed: Use the full page address in Userscripts and harden the install prompt
+- **listonic:** Improved: Add Disable ads and Disable telemetry for Listonic 9.25.2
+- **sofascore:** Fixed: Turn Spoof signature on by default and warn about GmsCore and clones
+- **listonic:** Fixed: Address review findings for Disable ads and Disable telemetry
+- **gms:** Fixed: Rename permission groups and trees when a clone changes the package
+- **truecaller:** Fixed: Hide the full-screen after-call for saved contacts too
+- **beeper:** Fixed: Updated to version 4.67.0
+- **sofascore:** Fixed: Updated to version 26.11.16
+- **sofascore:** Fixed: Stop QuickHide and SpoilerFree from leaking league activities
+- Fixed: First audit batch (issue template links, notes, unlock wording, test key)
+- **spoiler:** Fixed: Log spoiler-check failures and fail closed for already-marked matches
+- **focus:** Fixed: Collect classes before mutating in Disable telemetry, refresh stale notes
+- **gms:** Fixed: Rename a bare-package provider authority and fail on resource authorities in clones
+- **samsungkeyboard:** Fixed: Make Stop remote updates and Always use GIPHY opt-in; record policy notes
+- **brave:** Fixed: Make the userscript store crash-safe and its backups round-trip
+- **news:** Fixed: Use interface dispatch for WebResourceRequest.getUrl in the WebView ad blocker
+- **controls:** Fixed: Keep the Calm restore point safe and keep cached icons offline
+- **release:** Fixed: Verify the exact stable asset, guard manual workflows, keep version-only notes
+- **shazam:** Fixed: Match the Spotify login redirect exactly instead of by string prefix
+- **guardian:** Fixed: Updated to version 6.242.23548
+- **fishbuddy:** Fixed: Updated to version 11.0.153
+- **youcut:** Fixed: Updated to version 1.730.1226
+- **futbin:** Fixed: Updated to version 27.17
+- **crex:** Fixed: Updated to version 26.11.08
+- **onefootball:** Fixed: Updated to version 15.152.0
+- **aquamail:** Fixed: Updated to version 2.8.2
+- **433:** Fixed: Updated to version 2.3.646
+- **gpsmapcamera:** Fixed: Updated to version 1.0.34
+- **librera:** Fixed: Updated to version 10.1.18
+- **mango:** Fixed: Updated to version 1.71
+- **notialarm:** Fixed: Updated to version 1.3.35
+- **viaplay:** Fixed: Updated to version 26.46.0
+- **prolauncher:** Fixed: Updated to version v2.4.5
+- **vesselfinder:** Fixed: Updated to version 6.8.0
+- **firefox:** Fixed: Updated to version 161.0
+- **samsungkeyboard:** Fixed: Keep clipboard and dialogs working with only Change package name on
+- **truecaller:** Fixed: Hide after-call screen for contacts saved in Android contacts too
+- **youcut:** Fixed: Accept APKs that also carry 32-bit libraries
+- **sofascore:** Improved: Add a switch to hide the Spanish gambling warning pop-up
+- **truecaller:** Improved: Hide the default caller ID banner and the Verified Business announcement
+- **wemuslim:** Improved: Add opt-in patches to hide the Messages tab, Me tab extras and the Ad-Free button
+- **truecaller:** Fixed: Keep the Google account type in the contact editor under GmsCore support
+- **outfit7:** Improved: Add My Talking Tom and My Talking Tom 2 with Disable ads
+- **outfit7:** Improved: Add opt-in Free purchases and Freeze pet meters to My Talking Tom
+- **gmscore:** Fixed: Rename every provider authority in the clone package ([#179](https://github.com/Abilash-22/OnlyCrex/issues/179))
+- **shazam:** Improved: Add a Spotify package option to Open in Morphe YouTube apps
+- **wemuslim:** Improved: Add opt-in Hide Me tab rows ([#135](https://github.com/Abilash-22/OnlyCrex/issues/135))
+- **truecaller:** Improved: Hide after-call for missed calls from contacts and the call log promo cards
+- **brave:** Improved: Add five opt-in privacy and tab patches
+- **fotmob:** Improved: Add a Push via Google Play services option to GmsCore support
+- **brave:** Improved: Add six opt-in link, page, display and menu patches
+- **brave:** Fixed: Updated to version 1.100.59
+- **easylauncher:** Fixed: Updated to version 1.10.35
+- **fairemail:** Fixed: Updated to version 1.2342
+- **firefoxfocus:** Fixed: Updated to version 161.0
+- **shazam:** Fixed: Updated to version 17.0.3
+- **minimalist:** Fixed: Updated to version 2.0.1
+- **scores365:** Fixed: Updated to version 15.0.3
+- **addmusic:** Fixed: Updated to version 9.7
+- **bbcnews:** Fixed: Updated to version 2026.11.0
+- **bluemail:** Fixed: Updated to version 2.2.440
+- **beeper:** Removed: The Beeper patches are removed for now because they no longer work. We will dig into it and bring them back as soon as we find a working solution
+- **hevy:** Fixed: Updated to version 3.3.0
+- **via:** Fixed: Updated to version 7.5.0
+- **transfermarkt:** Fixed: Updated to version 4.4.0
+- **notialarm:** Fixed: Updated to version 1.3.37
+- **viaplay:** Fixed: Updated to version 26.47.0
+- **adguard:** Improved: Add Enable Premium
+- **camscanner:** Improved: Add ads, premium, watermark, piracy and telemetry patches
+- **wink:** Improved: Add Disable ads
+- **camscanner:** Improved: Add GmsCore support and stop the login-expired prompt
+- **shazam:** Fixed: Accept a package repeated on several lines in the package options
+- **truecaller:** Improved: Add Hide subscription offers
+- **fishbuddy:** Fixed: Updated to version 11.0.156
+- **mango:** Fixed: Updated to version 1.72
+- **tv2play:** Fixed: Updated to version 2026.12
+- **allente:** Fixed: Updated to version 6.3.0.0
+- **fotmob:** Improved: Add Hide cookie banners
+- **taskito:** Fixed: Updated to version 26.11.2
+- **truecaller:** Fixed: Updated to version 26.46.7
+- **eyecon:** Improved: Add Eyecon Caller ID patches
+- **mp3tagger:** Improved: Add Automatic Tag Editor patches
+- **flatequalizer:** Improved: Add Flat Equalizer patches
+- **sofascore:** Improved: Add Glass navigation bar
+- **fotmob:** Improved: Add update prompt, promo card, settings row, live notification and article browser patches
+- **sofascore:** Improved: Add promo alert blocking, TV and prediction hiding, tip skipping and more promo switches
+- Fixed: Updated Monefy to version 1.23.2 and NotiAlarm to version 1.3.40
+- Fixed: Updated Smart Launcher to version 6.6 build 029
+- **brave:** Improved: Add Bookmark speed dial
+- **samsungkeyboard:** Fixed: Fill the renamed keyboard's clipboard history on One UI ([#199](https://github.com/Abilash-22/OnlyCrex/issues/199))
+- **brave:** Fixed: Keep the Most Visited card off the Bookmark speed dial grid ([#201](https://github.com/Abilash-22/OnlyCrex/issues/201))
+- **brave:** Fixed: Keep the Bookmark speed dial when Show top sites is off ([#201](https://github.com/Abilash-22/OnlyCrex/issues/201))
+- **eyecon:** Improved: Add Disable contact upload, Hide AI chat button and Disable update prompts
+- **sofascore:** Improved: Add Open links in browser and 24-hour time, hide more modules in Spoiler-free mode
+- **fotmob:** Improved: Add Hide main tabs, Start on Following, Hide onboarding sheets and Hide notification permission prompt
+- **eyecon:** Improved: Add Hide SMS tab, Hide ID+ tab, Hide Spam tab and AMOLED black
+- **sofascore:** Improved: Add Accent colours
+- **fotmob:** Fixed: Updated to version 243.18582.20261126
+- **sofascore:** Fixed: Updated to version 26.11.23
+- **sofascore:** Improved: Add Start sport and Date order
+- **fotmob:** Improved: Add Hide match tabs and Keep screen on in matches
+- **fotmob:** Improved: Hide scores in the Facts tab, team widget and league bracket
+- **fotmob:** Improved: Add Accent colours
+- **niagara:** Fixed: Updated to version 1.16.39
+- **outfit7:** Fixed: Updated My Talking Tom 2 to version 26.6.0.30070
+- **fishingpoints:** Improved: Add Spoof signature and GmsCore support so the map shows
+- **sofascore:** Improved: Add Material You backgrounds
+- **eyecon:** Improved: Add Hide Premium tab
+- **niagara:** Fixed: Updated to version 1.16.40
+- **flashscore:** Fixed: Make Spoiler-free mode and Hide competitions work on All Games and LIVE
+- **flashscore:** Fixed: Updated to version 26.12.1
+- **pcw:** Fixed: Updated to version 3.27
+- **librera:** Fixed: Updated to version 10.2.23
+- **fairemail:** Fixed: Updated to version 1.2343
+- **shazam:** Fixed: Updated to version 17.2.0-261126
+- **fishbuddy:** Fixed: Updated to version 11.0.158
+- **bluemail:** Fixed: Updated to version 2.2.448
+- **wsj:** Fixed: Updated to version 15.14.0.44975
+- **guardian:** Fixed: Updated to version 6.243.23599
+- **myfitnesspal:** Fixed: Updated to version 26.47.0
+- **addmusic:** Improved: Updated to version 9.8 and add Disable telemetry
+- **mango:** Improved: Updated to version 1.74 and add Disable telemetry
+- **notialarm:** Improved: Updated to version 1.3.44 and add Disable telemetry
+- **structured:** Improved: Updated to version 4.1.0 and add Disable telemetry
+- **smartwod:** Improved: Updated to version 1.48.3 and add Disable telemetry
+- **drtv:** Fixed: Updated to version 4.40.5
+- **firefox:** Fixed: Updated to version 161.0.1
+- **mailcom:** Fixed: Updated to version 9.22.1
+- **bluemail:** Improved: Add Disable telemetry
+- **pcw:** Improved: Add Disable telemetry
+- **fishbuddy:** Improved: Add Disable telemetry
+- **myfitnesspal:** Improved: Add Disable telemetry
+- **monefy:** Improved: Add Disable telemetry, updated to version 1.23.4
+- **camscanner:** Improved: Add Fix cloud sync
+- **drtv:** Improved: Add Disable ads
+- **notialarm:** Improved: Add Disable ads
+- **eyecon:** Fixed: Updated to version 4.2026.11.30.1453
+- **myfitnesspal:** Improved: Add Disable ads
+- **addmusic:** Improved: Add Disable ads
+- **camscanner:** Fixed: Stop the launch crash from Disable telemetry
+- **yarakids:** Improved: Add Enable Premium, Disable ads and Disable telemetry
+
+### Credits
+- Samsung Keyboard non-One UI base, privacy and GIF patches from https://github.com/bearinmindcat/morphe-patches (GPL-3.0)
+- Galaxy Buds3 Pro widget fix from MrCool-888/mrcool-patches (GPL-3.0)
+- Enable Pro patch from hoo-dles/morphe-patches via MrCool-888/mrcool-patches (GPL-3.0)
+- MonkeyScript userscript manager from Alastor-Kaneki/Morphe-Patches (GPL-3.0-or-later; parts adapted from violentmonkey/violentmonkey, MIT)
+
+### Download and verify
+
+[patches-1.0.0.mpp](https://github.com/Abilash-22/OnlyCrex/releases/download/v1.0.0/patches-1.0.0.mpp) · [SHA256SUMS.txt](https://github.com/Abilash-22/OnlyCrex/releases/download/v1.0.0/SHA256SUMS.txt)
+
+Build provenance: `gh attestation verify patches-1.0.0.mpp -R Abilash-22/OnlyCrex`
+
 ## 3.3.0 (2026-12-04)
 
 In this release: 10 new apps, 59 new patches for existing apps, 24 apps with patch changes, 27 compatibility updates, 1 removed app, 2 removed patches.
